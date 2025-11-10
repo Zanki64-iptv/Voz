@@ -1,0 +1,7 @@
+{
+  "name": "IA Voice Generator",
+  "description": "A text-to-speech application that uses the Gemini API to generate voice audio. Users can customize the voice, pitch, speed, and style of the generated speech.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
